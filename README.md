@@ -1,43 +1,47 @@
-# Wartek OS
+<div align="center">
+  <img src=".github/icon.svg" width="64" alt="">
+  <h1>Wartek OS</h1>
+  <p>A Mac-style desktop in the browser, where teammates build their own widgets.</p>
+  <p><a href="CONTRIBUTING.md">Contributing</a></p>
+</div>
 
-A macOS-inspired Team Web OS where team members build self-contained widgets.
-
-## Quick Start
+## Install
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open http://localhost:5173
+It opens at `http://localhost:5173`.
 
-## Adding Your Widget
+## Use
 
-1. Copy the template folder:
-   ```bash
-   cp -r src/apps/_templates src/apps/[your-name]/[widget-name]
-   ```
+Open a widget from its icon on the desktop. There are 17 so far, including Sticky Notes, Team Mood, Pomodoro, Hex Converter, Kalender, Weton Hari Ini, Savings Jar and Kata-Kata Hari Ini.
 
-2. Update `manifest.json` with your widget info
+## Add your widget
 
-3. Build your widget in `index.html`, `style.css`, and `main.js`
+1. Copy the template:
 
-4. Refresh the page - your icon appears automatically!
+```bash
+cp -r src/apps/_templates src/apps/<your-widget>
+```
 
-## Available Widgets
+2. Put its name, author and icon in `manifest.json`.
+3. Build it in `index.html`, `style.css` and `main.js`.
+4. Refresh the page, and the icon appears on the desktop.
 
-- **Sticky Notes** - Classic yellow sticky notes (Sarah)
-- **Team Mood** - Emoji voting for team mood (Mira)
-- **Hex Converter** - Color format converter (Jason)
-- **Pomodoro** - Focus timer (Alex)
+Widgets are kept apart, so yours can't break the rest. Save data with `localStorage`. The full guide is in [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Tech Stack
+## Develop
 
-- React 18
-- Vite
-- CSS (no frameworks)
-- localStorage for persistence
+```bash
+npm test
+npm run lint
+npm run build
+```
+
+It's built with React and Vite, with no CSS framework.
 
 ## License
 
-MIT
+MIT © [Afnizar Nur Ghifari](https://afnizarnur.com)
